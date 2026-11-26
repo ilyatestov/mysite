@@ -1,0 +1,14 @@
+{
+  "enabled": true,
+  "description": "Grill configuration for requirement clarification",
+  "capabilities": [
+    "clarify_requirements",
+    "identify_gaps",
+    "validate_assumptions",
+    "gather_context"
+  ],
+  "prompt_templates": {
+    "requirement_clarification": "Помогите уточнить требования к функциональности. Пожалуйста, задайте уточняющие вопросы и выявите возможные пробелы в описании.",
+    "context_gathering": "Соберите контекст для реализации функциональности. Какие дополнительные данные необходимы?"
+  }
+}

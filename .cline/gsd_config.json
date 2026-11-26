@@ -1,0 +1,16 @@
+{
+  "enabled": true,
+  "description": "GSD configuration for software development planning",
+  "capabilities": [
+    "create_plan",
+    "break_down_tasks",
+    "estimate_effort",
+    "identify_dependencies",
+    "define_deliverables"
+  ],
+  "prompt_templates": {
+    "development_planning": "Создайте план разработки для реализации функциональности. Разбейте на задачи и определите этапы.",
+    "task_breakdown": "Разбейте задачу на более мелкие подзадачи. Определите зависимости и ресурсы.",
+    "effort_estimation": "Оцените время и ресурсы, необходимые для реализации."
+  }
+}
