@@ -10,9 +10,9 @@ Designed for team onboarding — a new contributor can read the output and under
 ## Step 1: Resolve Version
 
 ```bash
-IFS= read -rd '' GSD_ARGS <<'GSD_ARGS_END_80a73a7753cfd28067ed576cb6e4f168' || true
+IFS= read -rd '' GSD_ARGS <<'GSD_ARGS_END_d458cced6b2f0e720202ca7b59e00d92' || true
 $ARGUMENTS
-GSD_ARGS_END_80a73a7753cfd28067ed576cb6e4f168
+GSD_ARGS_END_d458cced6b2f0e720202ca7b59e00d92
 GSD_ARGS=${GSD_ARGS%$'\n'}
 VERSION="$GSD_ARGS"
 ```
@@ -67,9 +67,9 @@ Read all files that exist. Missing files are fine — the summary adapts to what
 Find all phase directories:
 
 ```bash
-IFS= read -rd '' GSD_ARGS <<'GSD_ARGS_END_80a73a7753cfd28067ed576cb6e4f168' || true
+IFS= read -rd '' GSD_ARGS <<'GSD_ARGS_END_d458cced6b2f0e720202ca7b59e00d92' || true
 $ARGUMENTS
-GSD_ARGS_END_80a73a7753cfd28067ed576cb6e4f168
+GSD_ARGS_END_d458cced6b2f0e720202ca7b59e00d92
 GSD_ARGS=${GSD_ARGS%$'\n'}
 GSD_WS=$(echo " $GSD_ARGS" | sed -nE 's/.* --ws +["'\'']?([A-Za-z0-9][A-Za-z0-9._-]*).*/--ws \1/p' | head -1)
 gsd_run query init.progress ${GSD_WS:+--ws=${GSD_WS##* }}

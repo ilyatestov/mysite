@@ -459,9 +459,9 @@ This returns all phases with goals, disk status, and completion info.
 **Section-manifest gate (#2994):** `gsd_run` is already established above (`verify_completion` step) — fetch the dedicated `init.transition` bundle for the workstream-collision-check gate below:
 
 ```bash
-IFS= read -rd '' GSD_ARGS <<'GSD_ARGS_END_80a73a7753cfd28067ed576cb6e4f168' || true
+IFS= read -rd '' GSD_ARGS <<'GSD_ARGS_END_d458cced6b2f0e720202ca7b59e00d92' || true
 $ARGUMENTS
-GSD_ARGS_END_80a73a7753cfd28067ed576cb6e4f168
+GSD_ARGS_END_d458cced6b2f0e720202ca7b59e00d92
 GSD_ARGS=${GSD_ARGS%$'\n'}
 GSD_WS=$(echo " $GSD_ARGS" | sed -nE 's/.* --ws +["'\'']?([A-Za-z0-9][A-Za-z0-9._-]*).*/--ws \1/p' | head -1)
 INIT_TRANSITION=$(gsd_run query init.transition ${GSD_WS:+--ws=${GSD_WS##* }})

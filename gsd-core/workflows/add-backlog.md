@@ -57,9 +57,9 @@ Plans:
 Apply the `project_code` prefix (if set in `config.json`) so the backlog directory name is consistent with all other phase-creation paths:
 
 ```bash
-IFS= read -rd '' GSD_ARGS <<'GSD_ARGS_END_80a73a7753cfd28067ed576cb6e4f168' || true
+IFS= read -rd '' GSD_ARGS <<'GSD_ARGS_END_d458cced6b2f0e720202ca7b59e00d92' || true
 $ARGUMENTS
-GSD_ARGS_END_80a73a7753cfd28067ed576cb6e4f168
+GSD_ARGS_END_d458cced6b2f0e720202ca7b59e00d92
 GSD_ARGS=${GSD_ARGS%$'\n'}
 SLUG=$(gsd_run query generate-slug "$GSD_ARGS" --raw)
 PLANNING_ROOT=$(gsd_run query planning.inspect ${GSD_WS:+--ws=${GSD_WS##* }} --pick generated_from.planning_root)
@@ -74,9 +74,9 @@ touch "${PHASE_DIR}/.gitkeep"
 ## Step 5: Commit
 
 ```bash
-IFS= read -rd '' GSD_ARGS <<'GSD_ARGS_END_80a73a7753cfd28067ed576cb6e4f168' || true
+IFS= read -rd '' GSD_ARGS <<'GSD_ARGS_END_d458cced6b2f0e720202ca7b59e00d92' || true
 $ARGUMENTS
-GSD_ARGS_END_80a73a7753cfd28067ed576cb6e4f168
+GSD_ARGS_END_d458cced6b2f0e720202ca7b59e00d92
 GSD_ARGS=${GSD_ARGS%$'\n'}
 PLANNING_ROOT=$(gsd_run query planning.inspect ${GSD_WS:+--ws=${GSD_WS##* }} --pick generated_from.planning_root)
 : "${PLANNING_ROOT:?}"

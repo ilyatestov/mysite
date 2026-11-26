@@ -117,9 +117,9 @@ If `$VALIDATE_MODE` only:
 **Step 2: Initialize**
 
 ```bash
-IFS= read -rd '' GSD_ARGS <<'GSD_ARGS_END_80a73a7753cfd28067ed576cb6e4f168' || true
+IFS= read -rd '' GSD_ARGS <<'GSD_ARGS_END_d458cced6b2f0e720202ca7b59e00d92' || true
 $ARGUMENTS
-GSD_ARGS_END_80a73a7753cfd28067ed576cb6e4f168
+GSD_ARGS_END_d458cced6b2f0e720202ca7b59e00d92
 GSD_ARGS=${GSD_ARGS%$'\n'}
 DISCUSS_PARAM=""; if [[ "$GSD_ARGS" =~ (^|[[:space:]])--discuss([[:space:]]|$) ]]; then DISCUSS_PARAM="--discuss"; fi
 RESEARCH_PARAM=""; if [[ "$GSD_ARGS" =~ (^|[[:space:]])--research([[:space:]]|$) ]]; then RESEARCH_PARAM="--research"; fi
