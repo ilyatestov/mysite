@@ -1,0 +1,12 @@
+{
+    "model": "Qwen3-Coder-30B-A3B-Instruct",
+    "api_base": "http://localhost:1234",
+    "temperature": 0.7,
+    "max_tokens": 2048,
+    "top_p": 0.9,
+    "frequency_penalty": 0.0,
+    "presence_penalty": 0.0,
+    "grill_enabled": true,
+    "gsd_enabled": true,
+    "local_model_path": "models/Qwen3-Coder-30B-A3B-Instruct"
+}

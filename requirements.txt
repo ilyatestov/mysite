@@ -1,0 +1,13 @@
+# Core dependencies for local AI model integration
+llama-cpp-python>=0.2.0
+transformers>=4.30.0
+torch>=2.0.0
+accelerate>=0.20.0
+
+# Development tools
+pytest>=7.0.0
+black>=23.0.0
+flake8>=6.0.0
+
+# Cline specific dependencies
+cline>=1.0.0
