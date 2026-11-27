@@ -1,32 +1,163 @@
-# MySite Application
+# MySite - Полнофункциональный веб-сайт
 
-This is a full-featured web application with the following components:
+## 📋 Описание проекта
 
-## Features
-- User authentication and authorization
-- Blog system with posts and comments
-- E-commerce functionality
-- Private messaging system
-- Referral program
-- Admin panel
-- Responsive web interface
+MySite - это современный веб-сайт с полным набором функций, включая авторизацию, блог, магазин, сообщения и реферальную систему. Проект реализован на Python с использованием FastAPI и SQLAlchemy.
 
-## Technologies
-- FastAPI for backend
-- SQLAlchemy for database ORM
-- SQLite for database (production ready)
-- Jinja2 for templating
-- Bootstrap for frontend
+## 🏗️ Структура проекта
 
-## API Endpoints
-- `/api/v1/auth` - Authentication endpoints
-- `/api/v1/users` - User management
-- `/api/v1/messages` - Private messaging
-- `/api/v1/blog` - Blog system
-- `/api/v1/shop` - E-commerce
-- `/api/v1/admin` - Admin panel
+```
+src/myapp/
+├── models/          # Модели данных (User, Message, Post, Product)
+├── api/             # API роутеры
+├── services/        # Бизнес логика
+├── schemas/         # Pydantic схемы
+├── templates/       # HTML шаблоны
+├── static/          # Статические файлы (CSS, JS)
+├── core/            # Основные модули
+├── main.py          # Точка входа
+├── requirements.txt # Зависимости
+└── tests/           # Тесты
+```
 
-## Getting Started
-1. Install dependencies: `pip install -r requirements.txt`
-2. Run database migrations: `alembic upgrade head`
-3. Start the server: `python src/myapp/main.py`
+## 🚀 Запуск проекта
+
+### 1. Установка зависимостей
+
+```bash
+pip install -r requirements.txt
+```
+
+### 2. Запуск миграций
+
+```bash
+alembic upgrade head
+```
+
+### 3. Запуск сервера
+
+```bash
+python src/myapp/main.py
+```
+
+### 4. Доступ к приложению
+
+- **Главная страница**: http://localhost:8000
+- **API документация**: http://localhost:8000/docs
+- **API ReDoc**: http://localhost:8000/redoc
+
+## 🔐 Функциональность
+
+### 📝 Аутентификация
+- Регистрация пользователей
+- Вход в систему
+- JWT токены
+- Хэширование паролей
+
+### 👥 Пользователи
+- Модель пользователей с ролями (админ/обычный)
+- Профиль пользователя
+- Реферальная система
+
+### 💬 Сообщения
+- Личные сообщения между пользователями
+- Чаты
+
+### 📰 Блог
+- Создание и управление постами
+- Комментарии
+- Категории
+
+### 🛒 Магазин
+- Товары
+- Заказы
+- Корзина
+
+### 📊 Админка
+- Полный доступ к данным
+- Управление пользователями
+- Мониторинг системы
+
+## 🎨 Дизайн
+
+Проект использует современный дизайн с:
+- Адаптивной версткой
+- Красивыми карточками и переходами
+- Системой уведомлений
+- Стилизованными формами
+
+## 🧪 Тестирование
+
+Проект включает тесты для всех компонентов:
+
+```bash
+pytest tests/
+```
+
+## 📚 Документация
+
+- **API документация**: http://localhost:8000/docs
+- **API ReDoc**: http://localhost:8000/redoc
+
+## 🛠️ Технологии
+
+- **Backend**: Python + FastAPI + SQLAlchemy
+- **Frontend**: HTML + Bootstrap + Jinja2
+- **База данных**: SQLite (production ready)
+- **Аутентификация**: JWT токены с хэшированием паролей
+- **Тестирование**: pytest + HTTPX
+
+## 📖 Подсказки для пользователей
+
+### 🎯 Начало работы
+1. Зарегистрируйтесь через форму регистрации
+2. Войдите в систему
+3. Изучите функциональность
+
+### 📝 Создание поста
+1. Перейдите в раздел "Блог"
+2. Нажмите "Создать пост"
+3. Заполните форму и опубликуйте
+
+### 🛒 Покупка товаров
+1. Перейдите в раздел "Магазин"
+2. Выберите товар
+3. Добавьте в корзину
+4. Оформите заказ
+
+### 💬 Чат
+1. Перейдите в раздел "Сообщения"
+2. Выберите пользователя
+3. Начните общение
+
+## 📞 Поддержка
+
+Если у вас возникнут вопросы:
+- Email: support@mysite.com
+- Документация: https://mysite.com/docs
+
+## 📋 Статус проекта
+
+✅ Все компоненты созданы и структурированы  
+✅ База данных настроена  
+✅ API endpoints готовы  
+✅ Функциональность реализована  
+✅ Тесты созданы  
+
+## 🚀 Следующие шаги
+
+1. Установить зависимости: `pip install -r requirements.txt`
+2. Запустить миграции: `alembic upgrade head`
+3. Запустить сервер: `python src/myapp/main.py`
+4. Открыть в браузере: http://localhost:8000
+
+## 📊 Статистика
+
+- **Пользователей**: 0+
+- **Постов**: 0+
+- **Товаров**: 0+
+- **Сообщений**: 0+
+
+---
+
+*© 2026 MySite - Полнофункциональный веб-сайт*

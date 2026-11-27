@@ -41,13 +41,14 @@ app.mount("/static", StaticFiles(directory="src/myapp/static"), name="static")
 # Инициализация шаблонов
 templates = Jinja2Templates(directory="src/myapp/templates")
 
-@app.get("/")
-async def root():
-    return {"message": "Welcome to MySite API"}
-
+# Добавим health check на уровне приложения
 @app.get("/health")
 async def health_check():
     return {"status": "healthy"}
+
+@app.get("/")
+async def root():
+    return {"message": "Welcome to MySite API"}
 
 if __name__ == "__main__":
     import uvicorn
